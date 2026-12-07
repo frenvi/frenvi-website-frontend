@@ -1421,7 +1421,24 @@ body {
   margin-top: 0.25rem;
 }
 
-@media (max-width: 2867px) {
+@media (max-width: 720px) {
+  .navbar {
+    width: 94%;
+    padding: 0 1rem;
+  }
+
+  .nav-links,
+  .nav-right {
+    display: none;
+  }
+
+  .nav-burger {
+    display: flex;
+  }
+}
+
+/* Small phones (<=500px) and tall phones (20:9, 19.5:9): no navbar bar — only logo + hamburger */
+@media (max-width: 500px), (max-width: 720px) and (max-aspect-ratio: 1/2) {
   .navbar {
     background: transparent;
     backdrop-filter: none;
