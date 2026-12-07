@@ -6,6 +6,8 @@ import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
 
 const API = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+const API_ORIGIN = API.replace(/\/api\/?$/, '')
+const assetUrl = (u) => (u && u.startsWith('/uploads') ? API_ORIGIN + u : u)
 
 const fallbackPosts = [
   {
@@ -150,7 +152,7 @@ function Blog() {
           {posts.map((post) => (
             <article key={post._id || post.id} className="blog-card" onClick={() => setSelectedPost(post)}>
               <div className="blog-card-image">
-                <img src={post.image} alt={post.title} />
+                <img src={assetUrl(post.image)} alt={post.title} />
               </div>
               <div className="blog-card-content">
                 <div className="blog-card-header">
@@ -179,7 +181,7 @@ function Blog() {
               </svg>
             </button>
             <div className="blog-modal-image">
-              <img src={selectedPost.image} alt={selectedPost.title} />
+              <img src={assetUrl(selectedPost.image)} alt={selectedPost.title} />
             </div>
             <div className="blog-modal-body">
               <div className="blog-modal-header">

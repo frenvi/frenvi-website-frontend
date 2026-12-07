@@ -6,6 +6,8 @@ import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
 
 const API = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
+const API_ORIGIN = API.replace(/\/api\/?$/, '')
+const assetUrl = (u) => (u && u.startsWith('/uploads') ? API_ORIGIN + u : u)
 
 const PALETTE = ['#FF3B3B', '#FFB400', '#8A4DFF', '#2F6BFF', '#12C26A']
 
@@ -154,7 +156,7 @@ function Teams() {
                     <article key={m._id} className="team-card team-card-clickable" onClick={() => setSelected({ member: m, section: section.name, color })}>
                       <div className="team-card-media" style={{ background: `linear-gradient(135deg, ${color}2e, ${color}12)` }}>
                         {m.image ? (
-                          <img src={m.image} alt={m.name} className="team-card-photo" />
+                          <img src={assetUrl(m.image)} alt={m.name} className="team-card-photo" />
                         ) : (
                           <span className="team-card-icon" style={{ color }}>{(m.name || '?').charAt(0).toUpperCase()}</span>
                         )}
@@ -185,7 +187,7 @@ function Teams() {
             </button>
             <div className="blog-modal-image team-modal-media" style={{ background: `linear-gradient(135deg, ${selected.color}2e, ${selected.color}12)` }}>
               {selected.member.image ? (
-                <img src={selected.member.image} alt={selected.member.name} className="team-modal-photo" />
+                <img src={assetUrl(selected.member.image)} alt={selected.member.name} className="team-modal-photo" />
               ) : (
                 <span className="team-modal-initial" style={{ color: selected.color }}>{(selected.member.name || '?').charAt(0).toUpperCase()}</span>
               )}
