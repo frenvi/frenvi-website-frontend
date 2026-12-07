@@ -155,6 +155,7 @@ function Teams() {
         </div>
 
       </nav>
+      <label htmlFor="nav-toggle" className="mobile-backdrop" aria-hidden="true" />
 
       <main className="policy-page">
         <div className="policy-content teams-page">

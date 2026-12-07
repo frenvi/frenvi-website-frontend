@@ -157,6 +157,7 @@ function Blog() {
         </div>
 
       </nav>
+      <label htmlFor="nav-toggle" className="mobile-backdrop" aria-hidden="true" />
 
       <section className="blog-section">
         <div className="blog-header">

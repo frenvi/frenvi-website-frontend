@@ -205,6 +205,7 @@ function CrazyCorner() {
         </div>
 
       </nav>
+      <label htmlFor="nav-toggle" className="mobile-backdrop" aria-hidden="true" />
 
       <section className="crazy-corner">
         <div className="crazy-content">

@@ -144,6 +144,7 @@ function HomePage() {
         </div>
 
       </nav>
+      <label htmlFor="nav-toggle" className="mobile-backdrop" aria-hidden="true" />
       <div className="hero">
         <img src={heroImage} alt="Hero" />
         <div className="sliding-section">

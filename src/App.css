@@ -1359,18 +1359,23 @@ body {
 .nav-burger {
   display: none;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
   gap: 5px;
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   cursor: pointer;
   padding: 8px;
-  border-radius: 10px;
+  border-radius: 12px;
   flex-shrink: 0;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
 }
 
 .nav-burger:hover {
-  background: rgba(255, 255, 255, 0.1);
+  background: rgba(0, 0, 0, 0.8);
 }
 
 .nav-burger span {
@@ -1398,6 +1403,18 @@ body {
 
 .nav-toggle:checked ~ .mobile-menu {
   display: flex;
+}
+
+.mobile-backdrop {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 998;
+  cursor: default;
+}
+
+.page:has(.nav-toggle:checked) .mobile-backdrop {
+  display: block;
 }
 
 .mobile-menu a {
@@ -1459,10 +1476,11 @@ body {
   .nav-burger {
     display: flex;
     background: rgba(0, 0, 0, 0.75);
-    backdrop-filter: blur(8px);
-    border: 1px solid rgba(255, 255, 255, 0.25);
-    width: 44px;
-    height: 44px;
+  }
+
+  /* keep logo + burger visible while menu is open (navbar auto-hides on scroll) */
+  .navbar:has(.nav-toggle:checked) {
+    transform: translateX(-50%) translateY(0) !important;
   }
 
   .mobile-menu {
