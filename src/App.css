@@ -1421,7 +1421,7 @@ body {
   margin-top: 0.25rem;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 2867px) {
   .navbar {
     background: transparent;
     backdrop-filter: none;
