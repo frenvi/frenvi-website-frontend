@@ -1436,3 +1436,30 @@ body {
     display: flex;
   }
 }
+
+/* Tall phones (20:9, 19.5:9): keep links visible in a compact scrollable row */
+@media (max-width: 720px) and (max-aspect-ratio: 1/2) {
+  .nav-links {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    gap: 0.4rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-links li {
+    flex-shrink: 0;
+  }
+
+  .nav-links a {
+    font-size: 11px;
+    padding: 5px 8px;
+    white-space: nowrap;
+  }
+}
