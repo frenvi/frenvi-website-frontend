@@ -1437,29 +1437,34 @@ body {
   }
 }
 
-/* Tall phones (20:9, 19.5:9): keep links visible in a compact scrollable row */
+/* Tall phones (20:9, 19.5:9): no navbar bar — only logo + hamburger */
 @media (max-width: 720px) and (max-aspect-ratio: 1/2) {
-  .nav-links {
-    display: flex;
-    flex: 1;
-    justify-content: center;
-    gap: 0.4rem;
-    overflow-x: auto;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
+  .navbar {
+    background: transparent;
+    backdrop-filter: none;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    width: 96%;
+    height: 44px;
+    padding: 0 0.5rem;
+    top: 16px;
   }
 
-  .nav-links::-webkit-scrollbar {
+  .nav-links,
+  .nav-right {
     display: none;
   }
 
-  .nav-links li {
-    flex-shrink: 0;
+  .nav-burger {
+    display: flex;
+    background: rgba(0, 0, 0, 0.45);
+    backdrop-filter: blur(6px);
   }
 
-  .nav-links a {
-    font-size: 11px;
-    padding: 5px 8px;
-    white-space: nowrap;
+  .mobile-menu {
+    top: calc(100% + 10px);
+    left: 0.5rem;
+    right: 0.5rem;
   }
 }
