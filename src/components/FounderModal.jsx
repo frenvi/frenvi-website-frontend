@@ -1,7 +1,5 @@
 import { useState } from 'react'
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
-
 function FounderModal({ isOpen, onClose }) {
   const [formData, setFormData] = useState({
     name: '',
@@ -27,17 +25,18 @@ function FounderModal({ isOpen, onClose }) {
       ? 'Public — founder may share my name and question'
       : 'Private — founder will not reveal my name'
 
-    const message = `Founder Question\n\nQuestion: ${formData.question}\n\nVisibility preference: ${visibilityLabel}`
-
     try {
-      const response = await fetch(`${API_URL}/contact`, {
+      const formDataToSend = new FormData()
+      formDataToSend.append('_subject', 'New Founder Question')
+      formDataToSend.append('_captcha', 'false')
+      formDataToSend.append('name', formData.name)
+      formDataToSend.append('email', formData.email)
+      formDataToSend.append('question', formData.question)
+      formDataToSend.append('visibility', visibilityLabel)
+
+      const response = await fetch('https://formsubmit.co/ajax/choula.frenvi@gmail.com', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
-          message,
-        }),
+        body: formDataToSend,
       })
 
       if (!response.ok) throw new Error('Submission failed')

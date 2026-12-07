@@ -34,6 +34,8 @@ function ApplicationModal({ isOpen, onClose }) {
 
     try {
       const formDataToSend = new FormData()
+      formDataToSend.append('_subject', 'New Crazy Corner Application')
+      formDataToSend.append('_captcha', 'false')
       formDataToSend.append('name', formData.name)
       formDataToSend.append('email', formData.email)
       formDataToSend.append('phone', formData.phone)
