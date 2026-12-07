@@ -1,3 +1,6 @@
 {
+  "env": {
+    "VITE_API_URL": "https://cms.frenvi.co/api"
+  },
   "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
 }
