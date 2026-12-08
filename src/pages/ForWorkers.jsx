@@ -5,6 +5,7 @@ import logo from '../assets/images/logo.jpg'
 import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
 import Seo from '../components/Seo'
+import { VEG_CATERING_ASSESSMENT } from '../data/vegCateringAssessment'
 
 const JOB_CATEGORIES = [
   'Veg Catering',
@@ -102,6 +103,29 @@ function ForWorkers() {
           <p>Whether you need a daily income or a flexible side income, Frenvi has veg catering Boons for every skill level:</p>
           <div className="seo-chips">
             {JOB_CATEGORIES.map((c) => <span key={c} className="seo-chip">{c}</span>)}
+          </div>
+        </div>
+      </section>
+
+      <section className="seo-page">
+        <div className="seo-container">
+          <h2>Veg Catering Skill Assessment</h2>
+          <p>
+            Every Doer goes through a skill test based on their experience level — Students,
+            Freelancers and Self-Employed. Here is what the veg catering assessment covers:
+          </p>
+          <div className="seo-levels">
+            {VEG_CATERING_ASSESSMENT.map((level) => (
+              <div className="seo-level" key={level.level}>
+                <h3>{level.level} <span>{level.items.length} questions</span></h3>
+                {level.items.map((item, i) => (
+                  <details className="seo-qa" key={i}>
+                    <summary>{item.q}</summary>
+                    <p>{item.a}</p>
+                  </details>
+                ))}
+              </div>
+            ))}
           </div>
         </div>
       </section>

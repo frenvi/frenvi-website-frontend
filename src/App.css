@@ -1857,6 +1857,70 @@ body {
   margin-bottom: 1.5rem;
 }
 
+.seo-levels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+  text-align: left;
+}
+
+.seo-level {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.seo-alt .seo-level {
+  background: #fafafa;
+}
+
+.seo-level h3 {
+  font-size: 1.05rem;
+  margin-bottom: 1rem;
+  color: #111;
+}
+
+.seo-level h3 span {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #888;
+  margin-left: 0.4rem;
+}
+
+.seo-qa {
+  border-top: 1px solid #eee;
+  padding: 0.7rem 0;
+}
+
+.seo-qa summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #222;
+  list-style: none;
+}
+
+.seo-qa summary::before {
+  content: '+';
+  display: inline-block;
+  width: 1.2rem;
+  color: var(--red);
+  font-weight: 700;
+}
+
+.seo-qa[open] summary::before {
+  content: '−';
+}
+
+.seo-qa p {
+  margin: 0.6rem 0 0.2rem 1.2rem;
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.6;
+}
+
 @media (max-width: 720px) {
   .seo-page {
     padding: 7rem 1rem 3rem;
