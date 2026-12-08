@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import '../App.css'
 import logo from '../assets/images/logo.jpg'
@@ -6,13 +6,6 @@ import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
 import Seo from '../components/Seo'
 import IndustryCategories from '../components/IndustryCategories'
-
-const STEPS = [
-  { title: 'Post a Boon', desc: 'Describe the job — cooking shift, catering event, delivery run, one-day requirement — set your budget and timing.' },
-  { title: 'Get matched with Doers', desc: 'Verified workers near you see your Boon. Your Crew — people who worked with you before — gets first access.' },
-  { title: 'Work starts with OTP', desc: 'The Doer arrives, you confirm work start with a simple OTP. Track everything in the app.' },
-  { title: 'Confirm & pay', desc: 'Happy with the work? End OTP confirms completion and payment is released instantly.' },
-]
 
 function ForBusinesses() {
   const navigate = useNavigate()
@@ -29,6 +22,27 @@ function ForBusinesses() {
       document.getElementById('download-app')?.scrollIntoView({ behavior: 'smooth' })
     }, 100)
   }
+
+  useEffect(() => {
+    let cancelled = false
+    let timer = null
+    const mountJourney = () => {
+      const journey = window.FrenviJourney
+      if (!journey || cancelled) return false
+      journey.mount('fb-poster-journey', journey.posterConfig)
+      return true
+    }
+    if (mountJourney()) return
+    timer = setInterval(() => {
+      if (mountJourney()) clearInterval(timer)
+    }, 200)
+    const stop = setTimeout(() => clearInterval(timer), 10000)
+    return () => {
+      cancelled = true
+      clearInterval(timer)
+      clearTimeout(stop)
+    }
+  }, [])
 
   return (
     <div className="page">
@@ -101,20 +115,9 @@ function ForBusinesses() {
         </div>
       </section>
 
-      <section className="seo-page">
+      <section className="seo-page seo-tight">
         <div className="seo-container">
-          <h2>How Hiring Works on Frenvi</h2>
-          <div className="seo-steps">
-            {STEPS.map((s, i) => (
-              <div className="seo-step" key={s.title}>
-                <span className="seo-step-num">{i + 1}</span>
-                <div>
-                  <h3>{s.title}</h3>
-                  <p>{s.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <div id="fb-poster-journey"></div>
           <h2>Built for Businesses That Need People Fast</h2>
           <ul className="seo-list">
             <li><strong>Crew first</strong> — your past workers and branch teams see Boons before the open market.</li>

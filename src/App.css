@@ -1856,11 +1856,13 @@ body {
   padding-top: 3rem;
 }
 
-#fw-doer-journey .fv-journey {
+#fw-doer-journey .fv-journey,
+#fb-poster-journey .fv-journey {
   padding: 0;
 }
 
-#fw-doer-journey .fv-card {
+#fw-doer-journey .fv-card,
+#fb-poster-journey .fv-card {
   box-shadow: 0 30px 70px rgba(0, 0, 0, 0.18);
 }
 
