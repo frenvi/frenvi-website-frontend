@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import '../App.css'
 import logo from '../assets/images/logo.jpg'
@@ -6,13 +6,6 @@ import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
 import Seo from '../components/Seo'
 import IndustryCategories from '../components/IndustryCategories'
-
-const STEPS = [
-  { title: 'Download the Frenvi app', desc: 'Get the app on Google Play and create your Doer profile in minutes.' },
-  { title: 'Discover Boons near you', desc: 'Browse hourly and one-day job opportunities — cooking shifts, catering gigs, delivery runs and more.' },
-  { title: 'Accept and complete the work', desc: 'Pick a Boon that fits your skills and schedule. Start work with a simple OTP.' },
-  { title: 'Get paid instantly', desc: 'Finish the job, confirm with the end OTP and receive payment right away.' },
-]
 
 function ForWorkers() {
   const navigate = useNavigate()
@@ -29,6 +22,27 @@ function ForWorkers() {
       document.getElementById('download-app')?.scrollIntoView({ behavior: 'smooth' })
     }, 100)
   }
+
+  useEffect(() => {
+    let cancelled = false
+    let timer = null
+    const mountJourney = () => {
+      const journey = window.FrenviJourney
+      if (!journey || cancelled) return false
+      journey.mount('fw-doer-journey', journey.doerConfig)
+      return true
+    }
+    if (mountJourney()) return
+    timer = setInterval(() => {
+      if (mountJourney()) clearInterval(timer)
+    }, 200)
+    const stop = setTimeout(() => clearInterval(timer), 10000)
+    return () => {
+      cancelled = true
+      clearInterval(timer)
+      clearTimeout(stop)
+    }
+  }, [])
 
   return (
     <div className="page">
@@ -103,18 +117,7 @@ function ForWorkers() {
 
       <section className="seo-page">
         <div className="seo-container">
-          <h2>How Frenvi Works for Doers</h2>
-          <div className="seo-steps">
-            {STEPS.map((s, i) => (
-              <div className="seo-step" key={s.title}>
-                <span className="seo-step-num">{i + 1}</span>
-                <div>
-                  <h3>{s.title}</h3>
-                  <p>{s.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <div id="fw-doer-journey"></div>
           <h2>Why Workers Choose Frenvi</h2>
           <ul className="seo-list">
             <li><strong>Hourly & one-day jobs</strong> — pick shifts that fit your day, not the other way around.</li>
