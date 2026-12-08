@@ -111,13 +111,10 @@ function HowItWorks() {
 
       <section className="seo-page seo-tight">
         <div className="seo-container">
-          <div id="hiw-poster-journey"></div>
-        </div>
-      </section>
-
-      <section className="seo-page seo-tight">
-        <div className="seo-container">
-          <div id="hiw-doer-journey"></div>
+          <div className="journey-grid">
+            <div id="hiw-poster-journey" className="journey-col"></div>
+            <div id="hiw-doer-journey" className="journey-col"></div>
+          </div>
           <div className="seo-cta-row">
             <Link to="/for-workers" className="seo-link">Find hourly work →</Link>
             <Link to="/for-businesses" className="seo-link">Hire workers →</Link>
