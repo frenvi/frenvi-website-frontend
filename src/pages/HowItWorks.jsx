@@ -5,6 +5,7 @@ import logo from '../assets/images/logo.jpg'
 import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
 import Seo from '../components/Seo'
+import { INDUSTRIES } from '../data/designations'
 
 const POSTER_STEPS = [
   { title: 'Post a Boon', desc: 'Describe the work — an hourly shift, a one-day job, a catering requirement — set your budget and timing.' },
@@ -127,6 +128,16 @@ function HowItWorks() {
             <Link to="/for-workers" className="seo-link">Find hourly work →</Link>
             <Link to="/for-businesses" className="seo-link">Hire workers →</Link>
           </div>
+          <h2>Work & Hiring Categories</h2>
+          <p>Frenvi covers hourly and one-day roles across these industries:</p>
+          {INDUSTRIES.map((ind) => (
+            <div className="seo-industry" key={ind.name}>
+              <h3>{ind.name}</h3>
+              <div className="seo-chips">
+                {ind.designations.map((d) => <span key={d} className="seo-chip">{d}</span>)}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

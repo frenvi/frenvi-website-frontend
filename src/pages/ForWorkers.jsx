@@ -5,12 +5,7 @@ import logo from '../assets/images/logo.jpg'
 import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
 import Seo from '../components/Seo'
-
-const JOB_CATEGORIES = [
-  'Cooking & Kitchen', 'Catering & Events', 'Delivery & Logistics', 'Cleaning & Housekeeping',
-  'Retail & Sales', 'Warehouse & Loading', 'Driving & Rides', 'Events & Promotions',
-  'Photography & Creative', 'Repair & Maintenance', 'Healthcare Support', 'Education & Tuition',
-]
+import { INDUSTRIES } from '../data/designations'
 
 const STEPS = [
   { title: 'Download the Frenvi app', desc: 'Get the app on Google Play and create your Doer profile in minutes.' },
@@ -102,9 +97,14 @@ function ForWorkers() {
         <div className="seo-container">
           <h2>Work in Any Category</h2>
           <p>Whether you need a daily income or a flexible side income, Frenvi has Boons across every skill:</p>
-          <div className="seo-chips">
-            {JOB_CATEGORIES.map((c) => <span key={c} className="seo-chip">{c}</span>)}
-          </div>
+          {INDUSTRIES.map((ind) => (
+            <div className="seo-industry" key={ind.name}>
+              <h3>{ind.name}</h3>
+              <div className="seo-chips">
+                {ind.designations.map((d) => <span key={d} className="seo-chip">{d}</span>)}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

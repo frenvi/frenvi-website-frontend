@@ -5,12 +5,7 @@ import logo from '../assets/images/logo.jpg'
 import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
 import Seo from '../components/Seo'
-
-const HIRE_CATEGORIES = [
-  'Event & Banquet Staff', 'Catering & Kitchen Crew', 'Delivery & Logistics',
-  'Retail & Store Support', 'Cleaning & Housekeeping', 'Warehouse & Loading',
-  'Promotions & Marketing', 'Driving & Transport', 'Security & Management',
-]
+import { INDUSTRIES } from '../data/designations'
 
 const STEPS = [
   { title: 'Post a Boon', desc: 'Describe the job — cooking shift, catering event, delivery run, one-day requirement — set your budget and timing.' },
@@ -102,9 +97,14 @@ function ForBusinesses() {
         <div className="seo-container">
           <h2>Staff for Any Requirement</h2>
           <p>From restaurant kitchens to banquet halls — hire people for exactly the hours you need:</p>
-          <div className="seo-chips">
-            {HIRE_CATEGORIES.map((c) => <span key={c} className="seo-chip">{c}</span>)}
-          </div>
+          {INDUSTRIES.map((ind) => (
+            <div className="seo-industry" key={ind.name}>
+              <h3>{ind.name}</h3>
+              <div className="seo-chips">
+                {ind.designations.map((d) => <span key={d} className="seo-chip">{d}</span>)}
+              </div>
+            </div>
+          ))}
         </div>
       </section>
 

@@ -1705,6 +1705,16 @@ body {
   text-decoration: underline;
 }
 
+.seo-industry {
+  margin-top: 1.5rem;
+}
+
+.seo-industry h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+  color: #171717;
+}
+
 .seo-chips {
   display: flex;
   flex-wrap: wrap;
