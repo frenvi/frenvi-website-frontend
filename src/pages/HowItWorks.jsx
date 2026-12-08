@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useEffect } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import '../App.css'
 import logo from '../assets/images/logo.jpg'
@@ -6,20 +6,6 @@ import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
 import Seo from '../components/Seo'
 import IndustryCategories from '../components/IndustryCategories'
-
-const POSTER_STEPS = [
-  { title: 'Post a Boon', desc: 'Describe the work — an hourly shift, a one-day job, a catering requirement — set your budget and timing.' },
-  { title: 'Doers discover it', desc: 'Verified workers nearby see your Boon. Your Crew sees it first; unfilled Boons open to everyone.' },
-  { title: 'OTP-confirmed work', desc: 'When the Doer arrives, confirm work start with an OTP. Everything is tracked in the app.' },
-  { title: 'End OTP, instant pay', desc: 'Confirm completion with the end OTP — payment is processed right away for the Doer.' },
-]
-
-const DOER_STEPS = [
-  { title: 'Sign up & build profile', desc: 'Join with your mobile number, complete your assessment and list your skills.' },
-  { title: 'Discover Boons', desc: 'Browse hourly and one-day opportunities — cooking, catering, delivery, events and more.' },
-  { title: 'Accept & work', desc: 'Choose a Boon that fits you, reach the workplace and start with the start OTP.' },
-  { title: 'Get paid instantly', desc: 'Complete the work, confirm with the end OTP and receive payment immediately.' },
-]
 
 function HowItWorks() {
   const navigate = useNavigate()
@@ -36,6 +22,28 @@ function HowItWorks() {
       document.getElementById('download-app')?.scrollIntoView({ behavior: 'smooth' })
     }, 100)
   }
+
+  useEffect(() => {
+    let cancelled = false
+    let timer = null
+    const mountJourneys = () => {
+      const journey = window.FrenviJourney
+      if (!journey || cancelled) return false
+      journey.mount('hiw-poster-journey', journey.posterConfig)
+      journey.mount('hiw-doer-journey', journey.doerConfig)
+      return true
+    }
+    if (mountJourneys()) return
+    timer = setInterval(() => {
+      if (mountJourneys()) clearInterval(timer)
+    }, 200)
+    const stop = setTimeout(() => clearInterval(timer), 10000)
+    return () => {
+      cancelled = true
+      clearInterval(timer)
+      clearTimeout(stop)
+    }
+  }, [])
 
   return (
     <div className="page">
@@ -93,44 +101,27 @@ function HowItWorks() {
         </div>
       </section>
 
-      <section className="seo-page seo-alt">
+      <section className="seo-page seo-tight seo-dark">
         <div className="seo-container">
-          <h2>For Businesses (Posters)</h2>
-          <div className="seo-steps">
-            {POSTER_STEPS.map((s, i) => (
-              <div className="seo-step" key={s.title}>
-                <span className="seo-step-num">{i + 1}</span>
-                <div>
-                  <h3>{s.title}</h3>
-                  <p>{s.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <h2>Work & Hiring Categories</h2>
+          <p>Frenvi covers hourly and one-day roles across these industries:</p>
+          <IndustryCategories />
         </div>
       </section>
 
-      <section className="seo-page seo-dark">
+      <section className="seo-page seo-tight">
         <div className="seo-container">
-          <h2>For Workers (Doers)</h2>
-          <div className="seo-steps">
-            {DOER_STEPS.map((s, i) => (
-              <div className="seo-step" key={s.title}>
-                <span className="seo-step-num">{i + 1}</span>
-                <div>
-                  <h3>{s.title}</h3>
-                  <p>{s.desc}</p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <div id="hiw-poster-journey"></div>
+        </div>
+      </section>
+
+      <section className="seo-page seo-tight">
+        <div className="seo-container">
+          <div id="hiw-doer-journey"></div>
           <div className="seo-cta-row">
             <Link to="/for-workers" className="seo-link">Find hourly work →</Link>
             <Link to="/for-businesses" className="seo-link">Hire workers →</Link>
           </div>
-          <h2>Work & Hiring Categories</h2>
-          <p>Frenvi covers hourly and one-day roles across these industries:</p>
-          <IndustryCategories />
         </div>
       </section>
 
