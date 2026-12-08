@@ -223,8 +223,8 @@ function HomePage() {
           <p>Our streamlined process ensures smooth project execution from start to finish</p>
         </div>
         <div className="journey-grid">
-          <div id="frenvi-doer-journey" className="journey-col"></div>
           <div id="frenvi-poster-journey" className="journey-col"></div>
+          <div id="frenvi-doer-journey" className="journey-col"></div>
         </div>
       </section>
 
