@@ -1706,13 +1706,44 @@ body {
 }
 
 .seo-industry {
-  margin-top: 1.5rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
+  margin-top: 0.6rem;
+  overflow: hidden;
 }
 
-.seo-industry h3 {
-  font-size: 1.15rem;
-  margin-bottom: 0.4rem;
+.seo-industry-btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fff;
+  border: none;
+  padding: 0.85rem 1rem;
+  font-size: 1.05rem;
+  font-weight: 600;
   color: #171717;
+  cursor: pointer;
+  text-align: left;
+}
+
+.seo-industry-btn:hover {
+  background: #fafafa;
+}
+
+.seo-industry-arrow {
+  transition: transform 0.2s ease;
+  color: #ff3b3b;
+  font-size: 0.8rem;
+}
+
+.seo-industry-arrow.open {
+  transform: rotate(180deg);
+}
+
+.seo-industry .seo-chips {
+  padding: 0 1rem 1rem;
+  margin-top: 0;
 }
 
 .seo-chips {
