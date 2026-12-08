@@ -93,7 +93,7 @@ function ForBusinesses() {
         </div>
       </section>
 
-      <section className="seo-page seo-alt">
+      <section className="seo-page seo-alt seo-dark">
         <div className="seo-container">
           <h2>Staff for Any Requirement</h2>
           <p>From restaurant kitchens to banquet halls — hire people for exactly the hours you need:</p>

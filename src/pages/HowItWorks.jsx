@@ -110,7 +110,7 @@ function HowItWorks() {
         </div>
       </section>
 
-      <section className="seo-page">
+      <section className="seo-page seo-dark">
         <div className="seo-container">
           <h2>For Workers (Doers)</h2>
           <div className="seo-steps">

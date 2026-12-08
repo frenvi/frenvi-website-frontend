@@ -93,7 +93,7 @@ function ForWorkers() {
         </div>
       </section>
 
-      <section className="seo-page seo-alt">
+      <section className="seo-page seo-alt seo-dark">
         <div className="seo-container">
           <h2>Work in Any Category</h2>
           <p>Whether you need a daily income or a flexible side income, Frenvi has Boons across every skill:</p>

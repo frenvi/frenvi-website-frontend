@@ -1706,10 +1706,13 @@ body {
 }
 
 .seo-industry {
-  border: 1px solid #000;
-  border-radius: 10px;
-  margin-top: 0.6rem;
-  overflow: hidden;
+  margin-top: 1.5rem;
+}
+
+.seo-industry h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.4rem;
+  color: #171717;
 }
 
 .seo-industry-btn {
@@ -1717,18 +1720,19 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #000;
-  border: none;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 10px;
   padding: 0.85rem 1rem;
   font-size: 1.05rem;
   font-weight: 600;
-  color: #fff;
+  color: #171717;
   cursor: pointer;
   text-align: left;
 }
 
 .seo-industry-btn:hover {
-  background: #1a1a1a;
+  background: #fafafa;
 }
 
 .seo-industry-arrow {
@@ -1742,8 +1746,7 @@ body {
 }
 
 .seo-industry .seo-chips {
-  padding: 0 1rem 1rem;
-  margin-top: 0;
+  margin-top: 0.6rem;
 }
 
 .seo-chips {
@@ -1842,6 +1845,45 @@ body {
   margin-top: 2rem;
   font-size: 0.95rem;
   color: #555;
+}
+
+.seo-page.seo-dark {
+  background: #000;
+}
+
+.seo-dark h1,
+.seo-dark h2 {
+  color: #fff;
+}
+
+.seo-dark p,
+.seo-dark .seo-lead,
+.seo-dark .seo-list li,
+.seo-dark .seo-note {
+  color: #ccc;
+}
+
+.seo-dark .seo-industry-btn {
+  background: #fff;
+  border-color: #fff;
+  color: #000;
+}
+
+.seo-dark .seo-industry-btn:hover {
+  background: #f0f0f0;
+}
+
+.seo-dark .seo-step {
+  background: #1a1a1a;
+  border-color: #333;
+}
+
+.seo-dark .seo-step h3 {
+  color: #fff;
+}
+
+.seo-dark .seo-step p {
+  color: #bbb;
 }
 
 .faq-list {
