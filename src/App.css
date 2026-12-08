@@ -1857,17 +1857,17 @@ body {
 }
 
 #fw-doer-journey .fv-journey,
-#fb-poster-journey .fv-journey,
-#hiw-poster-journey .fv-journey,
-#hiw-doer-journey .fv-journey {
+#fb-poster-journey .fv-journey {
   padding: 0;
 }
 
 #fw-doer-journey .fv-card,
-#fb-poster-journey .fv-card,
-#hiw-poster-journey .fv-card,
-#hiw-doer-journey .fv-card {
+#fb-poster-journey .fv-card {
   box-shadow: 0 30px 70px rgba(0, 0, 0, 0.18);
+}
+
+.seo-container.seo-wide {
+  max-width: 1280px;
 }
 
 .seo-page.seo-dark {

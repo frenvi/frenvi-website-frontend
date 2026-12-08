@@ -110,7 +110,7 @@ function HowItWorks() {
       </section>
 
       <section className="seo-page seo-tight">
-        <div className="seo-container">
+        <div className="seo-container seo-wide">
           <div className="journey-grid">
             <div id="hiw-poster-journey" className="journey-col"></div>
             <div id="hiw-doer-journey" className="journey-col"></div>
