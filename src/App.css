@@ -1551,6 +1551,57 @@ body {
   .phone-screen-video {
     border-radius: 14px;
   }
+
+  .founders-talk {
+    padding: 2rem 1rem;
+  }
+
+  .founders-content {
+    flex-wrap: nowrap;
+    gap: 0.75rem;
+    align-items: stretch;
+  }
+
+  .founder-image {
+    flex: 0.9;
+    min-width: 0;
+  }
+
+  .founder-img {
+    max-width: 100%;
+    border-radius: 12px;
+  }
+
+  .founder-text {
+    flex: 1.1;
+    min-width: 0;
+    padding: 0.75rem;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .founder-text h2 {
+    font-size: 1rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .founder-quote-block {
+    padding: 0.75rem;
+    border-left-width: 3px;
+    border-radius: 0 10px 10px 0;
+  }
+
+  .founder-quote {
+    font-size: 0.68rem;
+    line-height: 1.55;
+    margin-bottom: 0.5rem;
+  }
+
+  .founder-name {
+    font-size: 0.7rem;
+  }
 }
 
 /* Small phones (<=500px) and tall phones (20:9, 19.5:9): no navbar bar — only logo + hamburger */
