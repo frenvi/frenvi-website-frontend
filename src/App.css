@@ -1452,6 +1452,34 @@ body {
   .nav-burger {
     display: flex;
   }
+
+  .sliding-section {
+    left: 4%;
+    width: 72%;
+    max-width: none;
+    padding: 1rem 0.9rem;
+    gap: 0.4rem;
+    border-radius: 14px;
+  }
+
+  .nav-arrow {
+    padding: 0.15rem;
+  }
+
+  .nav-arrow svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .slide-content h3 {
+    font-size: 0.95rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .slide-content p {
+    font-size: 0.78rem;
+    line-height: 1.5;
+  }
 }
 
 /* Small phones (<=500px) and tall phones (20:9, 19.5:9): no navbar bar — only logo + hamburger */
