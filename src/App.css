@@ -1698,6 +1698,24 @@ body {
   margin-top: 0;
 }
 
+.seo-cta-row .seo-link {
+  display: inline-block;
+  background: #000;
+  color: #fff;
+  font-weight: 700;
+  padding: 0.8rem 1.6rem;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.seo-cta-row .seo-link:hover {
+  background: #1a1a1a;
+  transform: translateY(-2px);
+  text-decoration: none;
+}
+
 .seo-link {
   color: var(--red);
   font-weight: 600;
