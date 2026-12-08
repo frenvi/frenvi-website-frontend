@@ -7,12 +7,14 @@ import Footer from '../components/Footer'
 import Seo from '../components/Seo'
 
 const JOB_CATEGORIES = [
-  'Veg Catering',
+  'Cooking & Kitchen', 'Catering & Events', 'Delivery & Logistics', 'Cleaning & Housekeeping',
+  'Retail & Sales', 'Warehouse & Loading', 'Driving & Rides', 'Events & Promotions',
+  'Photography & Creative', 'Repair & Maintenance', 'Healthcare Support', 'Education & Tuition',
 ]
 
 const STEPS = [
   { title: 'Download the Frenvi app', desc: 'Get the app on Google Play and create your Doer profile in minutes.' },
-  { title: 'Discover Boons near you', desc: 'Browse hourly and one-day veg catering opportunities for functions, events and small gatherings.' },
+  { title: 'Discover Boons near you', desc: 'Browse hourly and one-day job opportunities — cooking shifts, catering gigs, delivery runs and more.' },
   { title: 'Accept and complete the work', desc: 'Pick a Boon that fits your skills and schedule. Start work with a simple OTP.' },
   { title: 'Get paid instantly', desc: 'Finish the job, confirm with the end OTP and receive payment right away.' },
 ]
@@ -37,7 +39,7 @@ function ForWorkers() {
     <div className="page">
       <Seo
         title="Hourly Jobs & Part-Time Work in India"
-        description="Find hourly and part-time veg catering jobs across India on Frenvi — functions, events, kitchen crew and daily shifts. Instant payouts, flexible hours."
+        description="Find hourly jobs, part-time work and one-day gigs across India on Frenvi — cooking, catering, delivery, events and more. Instant payouts, flexible shifts."
         path="/for-workers"
       />
       <nav className="navbar">
@@ -84,7 +86,7 @@ function ForWorkers() {
           <h1>Hourly Jobs & Part-Time Work Across India</h1>
           <p className="seo-lead">
             Frenvi connects workers with hourly jobs, part-time shifts and one-day gigs —
-            from veg catering for functions and events to daily kitchen crew shifts.
+            from cooking and catering to delivery, events and everything in between.
             Work on your schedule, get paid instantly.
           </p>
           <div className="seo-cta-row">
@@ -98,8 +100,8 @@ function ForWorkers() {
 
       <section className="seo-page seo-alt">
         <div className="seo-container">
-          <h2>Veg Catering Work</h2>
-          <p>Whether you need a daily income or a flexible side income, Frenvi has veg catering Boons for every skill level:</p>
+          <h2>Work in Any Category</h2>
+          <p>Whether you need a daily income or a flexible side income, Frenvi has Boons across every skill:</p>
           <div className="seo-chips">
             {JOB_CATEGORIES.map((c) => <span key={c} className="seo-chip">{c}</span>)}
           </div>
@@ -124,7 +126,7 @@ function ForWorkers() {
           <ul className="seo-list">
             <li><strong>Hourly & one-day jobs</strong> — pick shifts that fit your day, not the other way around.</li>
             <li><strong>Instant payouts</strong> — get paid as soon as the work is confirmed.</li>
-            <li><strong>All skills welcome</strong> — veg catering and kitchen crew work.</li>
+            <li><strong>All skills welcome</strong> — cooking, driving, events, delivery, retail and more.</li>
             <li><strong>Build your reputation</strong> — completed Boons build a profile that attracts better work.</li>
           </ul>
           <p className="seo-note">

@@ -15,7 +15,7 @@ const POSTER_STEPS = [
 
 const DOER_STEPS = [
   { title: 'Sign up & build profile', desc: 'Join with your mobile number, complete your assessment and list your skills.' },
-  { title: 'Discover Boons', desc: 'Browse hourly and one-day veg catering opportunities for functions and events.' },
+  { title: 'Discover Boons', desc: 'Browse hourly and one-day opportunities — cooking, catering, delivery, events and more.' },
   { title: 'Accept & work', desc: 'Choose a Boon that fits you, reach the workplace and start with the start OTP.' },
   { title: 'Get paid instantly', desc: 'Complete the work, confirm with the end OTP and receive payment immediately.' },
 ]

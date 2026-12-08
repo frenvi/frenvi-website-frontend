@@ -7,11 +7,13 @@ import Footer from '../components/Footer'
 import Seo from '../components/Seo'
 
 const HIRE_CATEGORIES = [
-  'Veg Catering Crew',
+  'Event & Banquet Staff', 'Catering & Kitchen Crew', 'Delivery & Logistics',
+  'Retail & Store Support', 'Cleaning & Housekeeping', 'Warehouse & Loading',
+  'Promotions & Marketing', 'Driving & Transport', 'Security & Management',
 ]
 
 const STEPS = [
-  { title: 'Post a Boon', desc: 'Describe the veg catering job — function crew, kitchen shift, one-day event requirement — set your budget and timing.' },
+  { title: 'Post a Boon', desc: 'Describe the job — cooking shift, catering event, delivery run, one-day requirement — set your budget and timing.' },
   { title: 'Get matched with Doers', desc: 'Verified workers near you see your Boon. Your Crew — people who worked with you before — gets first access.' },
   { title: 'Work starts with OTP', desc: 'The Doer arrives, you confirm work start with a simple OTP. Track everything in the app.' },
   { title: 'Confirm & pay', desc: 'Happy with the work? End OTP confirms completion and payment is released instantly.' },
@@ -37,7 +39,7 @@ function ForBusinesses() {
     <div className="page">
       <Seo
         title="Hire Workers for Hourly & One-Day Jobs in India"
-        description="Post a Boon on Frenvi and hire verified veg catering crew for hourly shifts, one-day jobs and events — across India. Instant payouts for workers, trusted crew for you."
+        description="Post a Boon on Frenvi and hire verified workers for hourly shifts, one-day jobs, events, catering and more — across India. Instant payouts for workers, trusted crew for you."
         path="/for-businesses"
       />
       <nav className="navbar">
@@ -83,7 +85,7 @@ function ForBusinesses() {
           <p className="seo-eyebrow">For Businesses</p>
           <h1>Hire Workers for Hourly Jobs & One-Day Requirements</h1>
           <p className="seo-lead">
-            Need veg catering crew for a function, a kitchen shift or a one-day
+            Need staff for a catering event, a kitchen shift, a delivery rush or a one-day
             requirement? Post a Boon on Frenvi and get matched with verified Doers —
             or fill it first with your own trusted Crew.
           </p>
@@ -98,8 +100,8 @@ function ForBusinesses() {
 
       <section className="seo-page seo-alt">
         <div className="seo-container">
-          <h2>Veg Catering Staff</h2>
-          <p>From home functions to banquet halls — hire verified veg catering crew for exactly the hours you need:</p>
+          <h2>Staff for Any Requirement</h2>
+          <p>From restaurant kitchens to banquet halls — hire people for exactly the hours you need:</p>
           <div className="seo-chips">
             {HIRE_CATEGORIES.map((c) => <span key={c} className="seo-chip">{c}</span>)}
           </div>
