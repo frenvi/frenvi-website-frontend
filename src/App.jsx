@@ -99,10 +99,25 @@ function HomePage() {
   }, [])
 
   useEffect(() => {
-    const journey = window.FrenviJourney
-    if (!journey) return
-    journey.mount('frenvi-doer-journey', journey.doerConfig)
-    journey.mount('frenvi-poster-journey', journey.posterConfig)
+    let cancelled = false
+    let timer = null
+    const mountJourneys = () => {
+      const journey = window.FrenviJourney
+      if (!journey || cancelled) return false
+      journey.mount('frenvi-doer-journey', journey.doerConfig)
+      journey.mount('frenvi-poster-journey', journey.posterConfig)
+      return true
+    }
+    if (mountJourneys()) return
+    timer = setInterval(() => {
+      if (mountJourneys()) clearInterval(timer)
+    }, 200)
+    const stop = setTimeout(() => clearInterval(timer), 10000)
+    return () => {
+      cancelled = true
+      clearInterval(timer)
+      clearTimeout(stop)
+    }
   }, [])
 
   return (
