@@ -4,6 +4,7 @@ import '../App.css'
 import logo from '../assets/images/logo.jpg'
 import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
+import Seo from '../components/Seo'
 
 const API = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
 const API_ORIGIN = API.replace(/\/api\/?$/, '')

@@ -11,6 +11,12 @@ import Policies from './pages/Policies'
 import Tutorials from './pages/Tutorials'
 import NextWave from './pages/NextWave'
 import Teams from './pages/Teams'
+import ForWorkers from './pages/ForWorkers'
+import ForBusinesses from './pages/ForBusinesses'
+import HowItWorks from './pages/HowItWorks'
+import Faq from './pages/Faq'
+import BlogPost from './pages/BlogPost'
+import Seo from './components/Seo'
 import FounderModal from './components/FounderModal'
 import Footer from './components/Footer'
 
@@ -44,6 +50,11 @@ function App() {
       <Route path="/tutorials" element={<Tutorials />} />
       <Route path="/next-wave" element={<NextWave />} />
       <Route path="/teams" element={<Teams />} />
+      <Route path="/for-workers" element={<ForWorkers />} />
+      <Route path="/for-businesses" element={<ForBusinesses />} />
+      <Route path="/how-it-works" element={<HowItWorks />} />
+      <Route path="/faq" element={<Faq />} />
+      <Route path="/blog/:id" element={<BlogPost />} />
       <Route path="/admin" element={<Navigate to="/" replace />} />
       <Route path="/policy/:policy" element={<Policies />} />
     </Routes>
@@ -120,8 +131,34 @@ function HomePage() {
     }
   }, [])
 
+  const orgJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'Frenvi',
+    url: 'https://frenvi.co/',
+    logo: 'https://frenvi.co/favicon.png',
+    description: 'Frenvi connects businesses with workers for hourly jobs, part-time shifts and one-day requirements across India.',
+    sameAs: [
+      'https://www.youtube.com/@FRENVICO',
+      'https://www.facebook.com/Frenvi.co/',
+      'https://www.instagram.com/frenvi.co/',
+      'https://x.com/FrenviMedia',
+      'https://in.pinterest.com/frenvi_/',
+      'https://wa.me/917032735095',
+    ],
+  }
+
   return (
     <div className="page">
+      <Seo
+        title="Frenvi — Hourly Jobs & Hiring Platform in India"
+        description="Frenvi connects workers with hourly jobs, part-time shifts and one-day gigs across India — cooking, catering, delivery, events and more. Instant payouts for Doers, verified crews for Posters."
+        path="/"
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(orgJsonLd).replace(/</g, '\\u003c') }}
+      />
       <nav className={`navbar ${scrollDirection === 'down' ? 'navbar-hidden' : 'navbar-visible'}`}>
         <input type="checkbox" id="nav-toggle" className="nav-toggle" />
         <div className="nav-left">

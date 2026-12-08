@@ -4,6 +4,7 @@ import '../App.css'
 import logo from '../assets/images/logo.jpg'
 import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
+import Seo from '../components/Seo'
 
 const API = import.meta.env.VITE_API_URL || 'http://localhost:5000/api'
 const API_ORIGIN = API.replace(/\/api\/?$/, '')
@@ -123,6 +124,11 @@ function Blog() {
 
   return (
     <div className="page">
+      <Seo
+        title="Blog — Frenvi Updates & Stories"
+        description="Latest updates, stories and news from Frenvi — the hourly work platform connecting workers and businesses across India."
+        path="/blog"
+      />
       <nav className="navbar">
         <input type="checkbox" id="nav-toggle" className="nav-toggle" />
         <div className="nav-left">

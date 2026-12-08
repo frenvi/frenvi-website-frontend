@@ -1639,3 +1639,238 @@ body {
     right: 0.5rem;
   }
 }
+
+/* ---------- SEO content pages ---------- */
+.seo-page {
+  padding: 8rem 1.5rem 4rem;
+  background: var(--white);
+}
+
+.seo-page.seo-alt {
+  background: #f8f8f8;
+}
+
+.seo-container {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.seo-eyebrow {
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--red);
+  margin-bottom: 0.75rem;
+}
+
+.seo-page h1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: #000;
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 1.25rem;
+}
+
+.seo-page h2 {
+  font-size: 1.6rem;
+  color: #000;
+  font-weight: 700;
+  margin: 2.5rem 0 1rem;
+}
+
+.seo-lead {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.seo-cta-row {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.seo-link {
+  color: var(--red);
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.seo-link:hover {
+  text-decoration: underline;
+}
+
+.seo-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.seo-chip {
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 20px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.85rem;
+  color: #333;
+  font-weight: 500;
+}
+
+.seo-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 1rem;
+}
+
+.seo-step {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 14px;
+  padding: 1.25rem 1.5rem;
+}
+
+.seo-alt .seo-step {
+  background: #fff;
+}
+
+.seo-step-num {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--red);
+  color: #fff;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+
+.seo-step h3 {
+  font-size: 1.05rem;
+  color: #000;
+  margin-bottom: 0.3rem;
+}
+
+.seo-step p {
+  font-size: 0.92rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.seo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.seo-list li {
+  padding-left: 1.4rem;
+  position: relative;
+  font-size: 0.98rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.seo-list li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--red);
+}
+
+.seo-note {
+  margin-top: 2rem;
+  font-size: 0.95rem;
+  color: #555;
+}
+
+.faq-list {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.faq-item {
+  border-bottom: 1px solid #eee;
+  padding: 1.1rem 0;
+}
+
+.faq-item summary {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #000;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.faq-item summary::after {
+  content: '+';
+  color: var(--red);
+  font-size: 1.4rem;
+  font-weight: 400;
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+}
+
+.faq-item p {
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.7;
+}
+
+.seo-article {
+  padding-bottom: 6rem;
+}
+
+.seo-back {
+  display: inline-block;
+  color: var(--red);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+@media (max-width: 720px) {
+  .seo-page {
+    padding: 7rem 1rem 3rem;
+  }
+
+  .seo-page h1 {
+    font-size: 1.8rem;
+  }
+
+  .seo-page h2 {
+    font-size: 1.3rem;
+  }
+
+  .seo-step {
+    padding: 1rem;
+  }
+}

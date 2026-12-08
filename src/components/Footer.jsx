@@ -72,6 +72,11 @@ function Footer() {
           <h3>Quick Links</h3>
           <ul className="footer-links">
             <li><a href="#" onClick={() => window.open('https://play.google.com/store/apps/details?id=com.frenvi.co', '_blank')}>Download</a></li>
+            <li><a href="#" onClick={() => window.location.href = '/for-workers'}>Find Work</a></li>
+            <li><a href="#" onClick={() => window.location.href = '/for-businesses'}>Hire Workers</a></li>
+            <li><a href="#" onClick={() => window.location.href = '/how-it-works'}>How It Works</a></li>
+            <li><a href="#" onClick={() => window.location.href = '/faq'}>FAQ</a></li>
+            <li><a href="#" onClick={() => window.location.href = '/blog'}>Blog</a></li>
             <li><a href="#" onClick={() => window.location.href = '/tutorials'}>Tutorials</a></li>
             <li><a href="#" onClick={() => window.location.href = '/next-wave'}>Next Wave</a></li>
             <li><a href="#" onClick={() => window.location.href = '/teams'}>Teams</a></li>

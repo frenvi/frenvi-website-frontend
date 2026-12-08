@@ -5,6 +5,7 @@ import logo from '../assets/images/logo.jpg'
 import aboutTeam from '../assets/images/about-team.jpg'
 import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
+import Seo from '../components/Seo'
 
 function ApplicationModal({ isOpen, onClose }) {
   const [formData, setFormData] = useState({
@@ -170,6 +171,11 @@ function CrazyCorner() {
 
   return (
     <div className="page">
+      <Seo
+        title="Crazy Corner — Join the Frenvi Team"
+        description="Not ordinary? Neither are we. Send your resume to join the Frenvi team."
+        path="/crazy-corner"
+      />
       <nav className="navbar">
         <input type="checkbox" id="nav-toggle" className="nav-toggle" />
         <div className="nav-left">

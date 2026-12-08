@@ -5,6 +5,7 @@ import logo from '../assets/images/logo.jpg'
 import ScriptWidget from '../components/ScriptWidget'
 import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
+import Seo from '../components/Seo'
 
 function NextWave() {
   const navigate = useNavigate()
@@ -24,6 +25,11 @@ function NextWave() {
 
   return (
     <div className="page">
+      <Seo
+        title="Next Wave — New Frenvi Features"
+        description="Explore Frenvi's upcoming features: Business Crew, Captain, Squad Mode, Boon Drops and more."
+        path="/next-wave"
+      />
       <nav className="navbar">
         <input type="checkbox" id="nav-toggle" className="nav-toggle" />
         <div className="nav-left">

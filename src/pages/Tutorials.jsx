@@ -5,6 +5,7 @@ import logo from '../assets/images/logo.jpg'
 import ScriptWidget from '../components/ScriptWidget'
 import FounderModal from '../components/FounderModal'
 import Footer from '../components/Footer'
+import Seo from '../components/Seo'
 
 function Tutorials() {
   const navigate = useNavigate()
@@ -24,6 +25,11 @@ function Tutorials() {
 
   return (
     <div className="page">
+      <Seo
+        title="Tutorials — How to Use Frenvi"
+        description="Step-by-step Frenvi tutorials: how Boons work, how to accept work, skill tests and more for Doers and Posters."
+        path="/tutorials"
+      />
       <nav className="navbar">
         <input type="checkbox" id="nav-toggle" className="nav-toggle" />
         <div className="nav-left">
