@@ -63,7 +63,7 @@ function Tutorials() {
       </nav>
       <label htmlFor="nav-toggle" className="mobile-backdrop" aria-hidden="true" />
 
-      <ScriptWidget src="/frenvi-tutorials.js" mountId="frenvi-tutorials" />
+      <ScriptWidget src="/frenvi-tutorials.js?v=2" mountId="frenvi-tutorials" />
       <FounderModal isOpen={isFounderOpen} onClose={() => setIsFounderOpen(false)} />
       <Footer />
     </div>

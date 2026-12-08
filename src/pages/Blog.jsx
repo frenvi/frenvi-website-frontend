@@ -95,15 +95,18 @@ function Blog() {
   const navigate = useNavigate()
   const [isFounderOpen, setIsFounderOpen] = useState(false)
   const [selectedPost, setSelectedPost] = useState(null)
-  const [posts, setPosts] = useState(fallbackPosts)
+  const [posts, setPosts] = useState([])
 
   useEffect(() => {
     fetch(`${API}/blogs`)
-      .then((r) => (r.ok ? r.json() : []))
+      .then((r) => {
+        if (!r.ok) throw new Error('API error')
+        return r.json()
+      })
       .then((data) => {
         if (Array.isArray(data)) setPosts(data)
       })
-      .catch(() => {})
+      .catch(() => setPosts(fallbackPosts))
   }, [])
 
   const goHome = () => {

@@ -63,7 +63,7 @@ function NextWave() {
       </nav>
       <label htmlFor="nav-toggle" className="mobile-backdrop" aria-hidden="true" />
 
-      <ScriptWidget src="/frenvi-next-wave.js" mountId="frenvi-next-wave" />
+      <ScriptWidget src="/frenvi-next-wave.js?v=2" mountId="frenvi-next-wave" />
       <FounderModal isOpen={isFounderOpen} onClose={() => setIsFounderOpen(false)} />
       <Footer />
     </div>
