@@ -6,18 +6,18 @@
 (function () {
   const STYLE_ID = "frenvi-journey-styles";
   const css = `
-  .fv-journey{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#14243d;padding:34px 20px;background:transparent}
+  .fv-journey{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:#000000;padding:34px 20px;background:transparent}
   .fv-journey *{box-sizing:border-box}
   .fv-card{max-width:1240px;margin:0 auto;background:rgba(255,255,255,.97);border-radius:42px;padding:54px 6.5% 50px;box-shadow:0 22px 55px rgba(0,0,0,.12);overflow:hidden}
   .fv-head{text-align:center;margin:0 auto 42px}
-  .fv-title{font-size:clamp(34px,4.5vw,58px);line-height:1.08;letter-spacing:-.04em;font-weight:800;margin:0;color:#14243d}
+  .fv-title{font-size:clamp(34px,4.5vw,58px);line-height:1.08;letter-spacing:-.04em;font-weight:800;margin:0;color:#000000}
   .fv-title span{color:#ff3b3b}
   .fv-subtitle{font-size:clamp(17px,2vw,25px);line-height:1.35;color:#4b5260;margin:13px 0 0}
   .fv-steps{max-width:1050px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
   .fv-step{display:grid;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr);align-items:center;min-height:122px;position:relative}
   .fv-step:before{display:none}
   .fv-copy{padding:22px 28px;border-top:1px solid #ffd9d9;border-bottom:1px solid #ffd9d9;min-height:102px;display:flex;flex-direction:column;justify-content:center}
-  .fv-copy h3{font-size:20px;line-height:1.2;margin:0 0 8px;font-weight:750;color:#17243a}
+  .fv-copy h3{font-size:20px;line-height:1.2;margin:0 0 8px;font-weight:750;color:#000000}
   .fv-copy p{font-size:16px;line-height:1.45;margin:0;color:#4d5360}
   .fv-copy.left{text-align:right;border-left:1px solid transparent;border-radius:0 0 0 0}
   .fv-copy.right{text-align:left}
