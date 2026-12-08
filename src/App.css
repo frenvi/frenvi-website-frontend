@@ -1706,7 +1706,7 @@ body {
 }
 
 .seo-industry {
-  border: 1px solid #e5e5e5;
+  border: 1px solid #000;
   border-radius: 10px;
   margin-top: 0.6rem;
   overflow: hidden;
@@ -1717,18 +1717,18 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background: #fff;
+  background: #000;
   border: none;
   padding: 0.85rem 1rem;
   font-size: 1.05rem;
   font-weight: 600;
-  color: #171717;
+  color: #fff;
   cursor: pointer;
   text-align: left;
 }
 
 .seo-industry-btn:hover {
-  background: #fafafa;
+  background: #1a1a1a;
 }
 
 .seo-industry-arrow {
