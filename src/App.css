@@ -1848,6 +1848,18 @@ body {
   color: #555;
 }
 
+.seo-page.seo-tight {
+  padding-top: 3rem;
+}
+
+#fw-doer-journey .fv-journey {
+  padding: 0;
+}
+
+#fw-doer-journey .fv-card {
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.18);
+}
+
 .seo-page.seo-dark {
   background: #000;
   max-width: 920px;

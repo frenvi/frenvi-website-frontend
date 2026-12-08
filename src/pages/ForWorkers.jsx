@@ -115,7 +115,7 @@ function ForWorkers() {
         </div>
       </section>
 
-      <section className="seo-page">
+      <section className="seo-page seo-tight">
         <div className="seo-container">
           <div id="fw-doer-journey"></div>
           <h2>Why Workers Choose Frenvi</h2>
