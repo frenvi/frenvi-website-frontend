@@ -1694,6 +1694,10 @@ body {
   margin-top: 2rem;
 }
 
+.seo-cta-row .apply-btn {
+  margin-top: 0;
+}
+
 .seo-link {
   color: var(--red);
   font-weight: 600;
