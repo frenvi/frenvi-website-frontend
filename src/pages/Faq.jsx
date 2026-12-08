@@ -9,7 +9,7 @@ import Seo from '../components/Seo'
 const FAQS = [
   {
     q: 'What is Frenvi?',
-    a: 'Frenvi is a platform that connects people who need workers (Posters — businesses, event managers, households) with people looking for work (Doers). Work is organised as Boons — hourly shifts, one-day jobs and short-term requirements across categories like cooking, catering, delivery, events and more.',
+    a: 'Frenvi is a platform that connects people who need workers (Posters — businesses, event managers, households) with people looking for work (Doers). Work is organised as Boons — hourly shifts, one-day jobs and short-term requirements, starting with veg catering across India.',
   },
   {
     q: 'What is a Boon?',
@@ -21,7 +21,7 @@ const FAQS = [
   },
   {
     q: 'How do businesses hire workers on Frenvi?',
-    a: 'Post a Boon describing the job — cooking shift, catering crew, delivery run, event staff — set your budget and timing. Verified Doers see it instantly, and your Crew (past workers and branch teams) gets first access.',
+    a: 'Post a Boon describing the veg catering requirement — crew for a function, kitchen shift, event staff — set your budget and timing. Verified Doers see it instantly, and your Crew (past workers and branch teams) gets first access.',
   },
   {
     q: 'How does payment work?',
@@ -29,7 +29,7 @@ const FAQS = [
   },
   {
     q: 'What kinds of jobs are available?',
-    a: 'Boons span many categories — cooking and kitchen work, catering and events, delivery and logistics, retail, cleaning, warehouse work, driving, promotions, photography and more. New categories keep getting added.',
+    a: 'Boons currently cover veg catering — crew for functions, events, weddings and daily kitchen shifts, across three skill levels: Students, Freelancers and Self-Employed. More categories are being added.',
   },
   {
     q: 'Is Frenvi available across India?',
